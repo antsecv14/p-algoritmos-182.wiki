@@ -1,4 +1,4 @@
-_Comandos basicos de git_
+### Comandos basicos de git
 * git clone -> clonar repositorio en nuestra maquina
 * git add -> Agregar archivos (Agrega todo lo que se haya modificado del archivo)
 * git commit -a -m"mensaje" -> Realizar un comentario
